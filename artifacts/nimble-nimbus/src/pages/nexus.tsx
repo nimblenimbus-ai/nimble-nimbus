@@ -1,4 +1,4 @@
-import { Wrench, Users, PenTool, UserStar } from "lucide-react";
+import { Wrench, Users, PenTool, UserStar, ArrowUpRight } from "lucide-react";
 import { Shell } from "@/components/layout/shell";
 import { PageHero } from "@/components/layout/page-hero";
 import { RouteBridge } from "@/components/layout/route-bridge";
@@ -69,6 +69,71 @@ export default function Nexus() {
                 </div>
               </article>
             ))}
+          </div>
+          <div
+            className="editorial-split"
+            style={{
+              marginTop: "clamp(56px, 7vw, 96px)",
+              paddingTop: "clamp(48px, 6vw, 80px)",
+              borderTop: "1px solid var(--line)",
+            }}
+          >
+            <span className="editorial-label mono reveal">
+              Nexus // Active partnership
+            </span>
+            <div className="editorial-copy reveal delay-1">
+              <p>
+                <a
+                  href="https://calumforsyth.substack.com/p/8536d263-b574-4d34-addd-e90dda9ef14d"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    color: "var(--accent)",
+                    textDecoration: "underline",
+                    textUnderlineOffset: "5px",
+                  }}
+                >
+                  Sidestep
+                </a>{" "}
+                is a life design club built with Calum Forsyth for people who
+                feel out of sync, not in crisis — big ideas, little experiments,
+                and a practical way to escape default mode.
+              </p>
+              <p className="small-copy">
+                Co-founded through Nimble Nimbus&rsquo;s Nexus syndicate,
+                Sidestep brings curious professionals together across London
+                supperclub salons, 12-week peer crews, and multi-day Sidequest
+                detours.
+              </p>
+              <div
+                style={{
+                  display: "flex",
+                  flexWrap: "wrap",
+                  gap: "24px",
+                  marginTop: "24px",
+                  fontSize: "15px",
+                  fontWeight: 600,
+                  letterSpacing: 0,
+                }}
+              >
+                <a
+                  href="https://calumforsyth.substack.com/p/8536d263-b574-4d34-addd-e90dda9ef14d"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    display: "inline-flex",
+                    alignItems: "center",
+                    gap: "6px",
+                    color: "var(--accent)",
+                    textDecoration: "underline",
+                    textUnderlineOffset: "4px",
+                  }}
+                >
+                  <span>Read Sidestep on Substack</span>
+                  <ArrowUpRight size={15} strokeWidth={1.8} aria-hidden="true" />
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </section>

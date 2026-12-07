@@ -1,4 +1,9 @@
-import { GitBranchPlus, Wrench, ChartNoAxesCombined } from "lucide-react";
+import {
+  GitBranchPlus,
+  Wrench,
+  ChartNoAxesCombined,
+  ArrowUpRight,
+} from "lucide-react";
 import { Shell } from "@/components/layout/shell";
 import { PageHero } from "@/components/layout/page-hero";
 import { RouteBridge } from "@/components/layout/route-bridge";
@@ -62,6 +67,89 @@ export default function Ventures() {
                 </div>
               </article>
             ))}
+          </div>
+          <div
+            className="editorial-split"
+            style={{
+              marginTop: "clamp(56px, 7vw, 96px)",
+              paddingTop: "clamp(48px, 6vw, 80px)",
+              borderTop: "1px solid var(--line)",
+            }}
+          >
+            <span className="editorial-label mono reveal">
+              Ventures // Live product
+            </span>
+            <div className="editorial-copy reveal delay-1">
+              <p>
+                <a
+                  href="https://divvo.me/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    color: "var(--accent)",
+                    textDecoration: "underline",
+                    textUnderlineOffset: "5px",
+                  }}
+                >
+                  divvo
+                </a>{" "}
+                is a free, browser-based app to split bills and track shared
+                expenses for group trips, households, and friends — built and
+                operated by Nimble Nimbus.
+              </p>
+              <p className="small-copy">
+                Share one private link in a group chat so everyone logs
+                unlimited expenses straight from their browser, even offline.
+                Built-in currency conversion, one-tap perspective switching, and
+                automatic debt simplification turn a trip into the fewest
+                transfers across any bank, with one-click Splitwise import and
+                no account required.
+              </p>
+              <div
+                style={{
+                  display: "flex",
+                  flexWrap: "wrap",
+                  gap: "24px",
+                  marginTop: "24px",
+                  fontSize: "15px",
+                  fontWeight: 600,
+                  letterSpacing: 0,
+                }}
+              >
+                <a
+                  href="https://divvo.me/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    display: "inline-flex",
+                    alignItems: "center",
+                    gap: "6px",
+                    color: "var(--accent)",
+                    textDecoration: "underline",
+                    textUnderlineOffset: "4px",
+                  }}
+                >
+                  <span>Visit divvo.me</span>
+                  <ArrowUpRight size={15} strokeWidth={1.8} aria-hidden="true" />
+                </a>
+                <a
+                  href="https://divvo.me/compare"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    display: "inline-flex",
+                    alignItems: "center",
+                    gap: "6px",
+                    color: "var(--display)",
+                    textDecoration: "underline",
+                    textUnderlineOffset: "4px",
+                  }}
+                >
+                  <span>Compare divvo</span>
+                  <ArrowUpRight size={15} strokeWidth={1.8} aria-hidden="true" />
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </section>
