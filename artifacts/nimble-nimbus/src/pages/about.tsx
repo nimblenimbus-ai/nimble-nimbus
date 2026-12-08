@@ -5,9 +5,9 @@ import { RouteBridge } from "@/components/layout/route-bridge";
 import { principles } from "@/data/content";
 
 const principleIcons: Record<string, typeof Compass> = {
-  "Taste Over Volume": Compass,
-  "Risk First": FlaskConical,
-  "Outcomes Only": ChartNoAxesCombined,
+  "Sharp Scope": Compass,
+  "Proof Before Plans": FlaskConical,
+  "Measured in Use": ChartNoAxesCombined,
 };
 
 export default function About() {
