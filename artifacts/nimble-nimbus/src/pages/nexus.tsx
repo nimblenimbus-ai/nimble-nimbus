@@ -166,15 +166,29 @@ export default function Nexus() {
                 >
                   Sidestep
                 </a>{" "}
-                is a life design club built with Calum Forsyth for people who
-                feel out of sync, not in crisis — big ideas, little experiments,
-                and a practical way to escape default mode.
+                is a life design club built with Design Strategy Director{" "}
+                <a
+                  href="https://www.linkedin.com/in/calum-forsyth-7337636/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    color: "var(--accent)",
+                    textDecoration: "underline",
+                    textUnderlineOffset: "5px",
+                  }}
+                >
+                  Calum Forsyth
+                </a>{" "}
+                for people who feel out of sync, not in crisis — big ideas,
+                little experiments, and a practical way to escape default mode.
               </p>
               <p className="small-copy">
-                Co-founded through Nimble Nimbus&rsquo;s Nexus syndicate,
-                Sidestep brings curious professionals together across London
-                supperclub salons, 12-week peer crews, and multi-day Sidequest
-                detours.
+                The first venture from the Nimble Nimbus Nexus syndicate,
+                Sidestep reimagines stale networking events for curious
+                professionals navigating the messy middle. Built around curated
+                London supperclub salons, it swaps transactional key-note
+                speeches for dinner-table honesty, high-trust sensemaking, and
+                bold thought experiments.
               </p>
               <div
                 style={{
@@ -201,6 +215,22 @@ export default function Nexus() {
                   }}
                 >
                   <span>Read Sidestep on Substack</span>
+                  <ArrowUpRight size={15} strokeWidth={1.8} aria-hidden="true" />
+                </a>
+                <a
+                  href="https://luma.com/lu74gc5d"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    display: "inline-flex",
+                    alignItems: "center",
+                    gap: "6px",
+                    color: "var(--display)",
+                    textDecoration: "underline",
+                    textUnderlineOffset: "4px",
+                  }}
+                >
+                  <span>Join the next salon on Luma</span>
                   <ArrowUpRight size={15} strokeWidth={1.8} aria-hidden="true" />
                 </a>
               </div>
