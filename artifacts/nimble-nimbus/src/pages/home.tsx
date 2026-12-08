@@ -4,7 +4,6 @@ import { Link } from "wouter";
 import { NimbusCloud } from "@/components/nimbus-cloud";
 import { HeroRainNav } from "@/components/layout/hero-rain-nav";
 import { Shell } from "@/components/layout/shell";
-import { ContactSection } from "@/components/contact-section";
 import { pathSteps } from "@/data/content";
 
 const pathIcons = {
@@ -226,7 +225,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <ContactSection />
     </Shell>
   );
 }
