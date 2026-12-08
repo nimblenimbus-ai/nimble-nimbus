@@ -113,30 +113,26 @@ export default function Nexus() {
                     LONDON
                   </span>
                 </div>
-                <svg
-                  viewBox="0 0 320 132"
-                  width="100%"
-                  role="img"
-                  aria-label="Diagram showing Sidestep's three experiment formats: Salons, Crews, and Sidequests"
-                  style={{ display: "block", marginTop: "16px" }}
+                <div
+                  style={{
+                    marginTop: "16px",
+                    border: "1px solid var(--line)",
+                    borderRadius: "4px",
+                    overflow: "hidden",
+                    background: "#028A0F",
+                  }}
                 >
-                  <line x1="24" y1="24" x2="24" y2="108" stroke="rgba(142, 197, 252, 0.4)" strokeWidth="1.2" strokeDasharray="3 3" />
-
-                  <circle cx="24" cy="24" r="5" fill="#113264" stroke="#8EC5FC" strokeWidth="1.5" />
-                  <rect x="44" y="8" width="272" height="30" rx="4" fill="rgba(142, 197, 252, 0.1)" stroke="rgba(212, 229, 249, 0.25)" />
-                  <text x="56" y="27" fill="#EAF2FD" fontSize="10" fontFamily="monospace">01 · SALONS</text>
-                  <text x="150" y="27" fill="#D4E5F9" fontSize="10" fontFamily="monospace">Supperclub conversations</text>
-
-                  <circle cx="24" cy="66" r="5" fill="#113264" stroke="#8EC5FC" strokeWidth="1.5" />
-                  <rect x="44" y="50" width="272" height="30" rx="4" fill="rgba(142, 197, 252, 0.14)" stroke="rgba(142, 197, 252, 0.45)" />
-                  <text x="56" y="69" fill="#EAF2FD" fontSize="10" fontFamily="monospace">02 · CREWS</text>
-                  <text x="150" y="69" fill="#D4E5F9" fontSize="10" fontFamily="monospace">12-week peer cohorts</text>
-
-                  <circle cx="24" cy="108" r="5" fill="#EAF2FD" stroke="#8EC5FC" strokeWidth="1.5" />
-                  <rect x="44" y="92" width="272" height="30" rx="4" fill="rgba(142, 197, 252, 0.18)" stroke="#8EC5FC" strokeOpacity="0.6" />
-                  <text x="56" y="111" fill="#EAF2FD" fontSize="10" fontFamily="monospace">03 · SIDEQUEST</text>
-                  <text x="150" y="111" fill="#D4E5F9" fontSize="10" fontFamily="monospace">Multi-day field detours</text>
-                </svg>
+                  <img
+                    src="/sidestep-mark.jpg"
+                    alt="Sidestep brand mark"
+                    style={{
+                      display: "block",
+                      width: "100%",
+                      aspectRatio: "16 / 10",
+                      objectFit: "cover",
+                    }}
+                  />
+                </div>
                 <div
                   className="mono"
                   style={{
