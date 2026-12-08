@@ -52,20 +52,16 @@ export interface Principle {
 
 export const principles: readonly Principle[] = [
   {
-    title: "Altitude",
-    copy: "The useful distance between a bright idea and a better decision.",
+    title: "Taste Over Volume",
+    copy: "Writing code is cheap now. Knowing what is worth building, and what to cut, is the real edge.",
   },
   {
-    title: "Velocity",
-    copy: "Forward motion without confusing speed for progress.",
+    title: "Risk First",
+    copy: "Test the hardest assumption with a real artifact before writing a roadmap or adding headcount.",
   },
   {
-    title: "Candour",
-    copy: "Straight answers on what works, what doesn't, and what the data tells us to try next.",
-  },
-  {
-    title: "Care",
-    copy: "Small details are not ceremony when they change how an idea lands.",
+    title: "Outcomes Only",
+    copy: "Shipped features are not progress. A product only counts when real users change what they do.",
   },
 ] as const;
 
