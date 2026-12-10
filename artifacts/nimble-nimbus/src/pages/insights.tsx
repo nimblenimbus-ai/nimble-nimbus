@@ -3,6 +3,7 @@ import { ArrowUpRight, Cherry, NotebookPen, Waves, X } from "lucide-react";
 import { Shell } from "@/components/layout/shell";
 import { PageHero } from "@/components/layout/page-hero";
 import { RouteBridge } from "@/components/layout/route-bridge";
+import { DisciplineFigure } from "@/components/discipline-figure";
 import { articles, type Article, type PublicationType } from "@/data/content";
 
 const publicationIcons: Record<PublicationType, typeof Cherry> = {
@@ -40,27 +41,30 @@ export default function Insights() {
         data-testid="section-insights-publication"
       >
         <div className="section-inner">
-          <div className="insights-lead">
-            <article className="lead-story reveal">
-              <div className="section-kicker reveal">
-                <span className="line" aria-hidden="true" />
-                <span className="mono">
-                  Latest field note // Thought bubbles worth sharing
-                </span>
-              </div>
-              <h2 className="display reveal">
-                Make the first version easy to argue with.
-              </h2>
+          <div className="section-kicker reveal">
+            <span className="line" aria-hidden="true" />
+            <span className="mono">
+              Latest field note // Thought bubbles worth sharing
+            </span>
+          </div>
+          <div className="lab-sprint">
+            <DisciplineFigure variant="learn" word="Learn" />
+            <div className="sprint-copy reveal delay-1">
+              <strong>
+                Make the first version
+                <br />
+                easy to argue with.
+              </strong>
               <p>
-                A note on why useful prototypes should create productive
-                disagreement before they create confidence.
+                Useful prototypes create productive disagreement before they
+                create confidence.
               </p>
-            </article>
-            <p className="publication-note reveal delay-1">
-              <strong>Nimble Nimbus Notes</strong>A field publication about
-              early-stage product thinking, creative partnership, and the useful
-              distance between an idea and its next move.
-            </p>
+              <p>
+                Nimble Nimbus Notes is a field publication about early-stage
+                product thinking, creative partnership, and the useful distance
+                between an idea and its next move.
+              </p>
+            </div>
           </div>
           <div className="incubation-line">
             {[
