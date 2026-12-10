@@ -2,6 +2,7 @@ import { Wrench, PenTool, UserStar, ArrowUpRight } from "lucide-react";
 import { Shell } from "@/components/layout/shell";
 import { PageHero } from "@/components/layout/page-hero";
 import { RouteBridge } from "@/components/layout/route-bridge";
+import { ProjectCard } from "@/components/project-card";
 
 const rosterRoles = [
   {
@@ -65,89 +66,26 @@ export default function Nexus() {
               </article>
             ))}
           </div>
-          <div
-            className="editorial-split"
-            style={{
-              marginTop: "clamp(56px, 7vw, 96px)",
-              paddingTop: "clamp(48px, 6vw, 80px)",
-              borderTop: "1px solid var(--line)",
-            }}
-          >
-            <div>
-              <span className="editorial-label mono reveal">
-                Nexus // Active partnership
-              </span>
-              <figure
-                className="reveal"
-                aria-label="Sidestep life design club formats schematic"
-                style={{
-                  margin: "24px 0 0",
-                  padding: "20px",
-                  border: "1px solid var(--line)",
-                  borderRadius: "6px",
-                  background: "rgba(17, 50, 100, 0.52)",
-                }}
-              >
-                <div
-                  className="mono"
-                  style={{
-                    display: "flex",
-                    justifyContent: "space-between",
-                    alignItems: "center",
-                    fontSize: "10px",
-                    letterSpacing: "0.08em",
-                    color: "var(--display)",
-                    paddingBottom: "14px",
-                    borderBottom: "1px solid var(--line)",
-                  }}
-                >
-                  <span>SIDESTEP // CLUB FORMAT</span>
-                  <span
-                    style={{
-                      padding: "2px 8px",
-                      borderRadius: "999px",
-                      background: "var(--wash)",
-                      color: "var(--accent)",
-                    }}
-                  >
-                    LONDON
-                  </span>
-                </div>
-                <div
-                  style={{
-                    marginTop: "16px",
-                    border: "1px solid var(--line)",
-                    borderRadius: "4px",
-                    overflow: "hidden",
-                    background: "#028A0F",
-                  }}
-                >
-                  <img
-                    src="/sidestep-mark.jpg"
-                    alt="Sidestep brand mark"
-                    style={{
-                      display: "block",
-                      width: "100%",
-                      aspectRatio: "16 / 10",
-                      objectFit: "cover",
-                    }}
-                  />
-                </div>
-                <div
-                  className="mono"
-                  style={{
-                    marginTop: "12px",
-                    paddingTop: "12px",
-                    borderTop: "1px solid var(--line)",
-                    fontSize: "10px",
-                    letterSpacing: "0.06em",
-                    color: "var(--subtext)",
-                  }}
-                >
-                  CO-FOUNDED VIA NEXUS · WITH CALUM FORSYTH
-                </div>
-              </figure>
-            </div>
+        </div>
+      </section>
+      <section className="section deep-field">
+        <div className="section-inner">
+          <div className="section-kicker reveal">
+            <span className="line" aria-hidden="true" />
+            <span className="mono">Nexus // Active partnerships</span>
+          </div>
+          <div className="editorial-split project-row">
+            <ProjectCard
+              tag="SIDESTEP // CLUB FORMAT"
+              badge="LONDON"
+              footer="CO-FOUNDED VIA NEXUS · WITH CALUM FORSYTH"
+              ariaLabel="Sidestep brand mark"
+              image={{
+                src: "/sidestep-mark.jpg",
+                alt: "Sidestep brand mark",
+                background: "#028A0F",
+              }}
+            />
             <div className="editorial-copy reveal delay-1">
               <p>
                 <a
