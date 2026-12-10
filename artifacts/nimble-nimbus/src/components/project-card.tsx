@@ -1,9 +1,7 @@
 import type { ReactNode } from "react";
 
 interface ProjectCardProps {
-  tag: string;
-  badge: string;
-  footer: string;
+  title: string;
   ariaLabel: string;
   image?: {
     src: string;
@@ -18,9 +16,7 @@ interface ProjectCardProps {
  * across Labs, Ventures, and Nexus.
  */
 export function ProjectCard({
-  tag,
-  badge,
-  footer,
+  title,
   ariaLabel,
   image,
   children,
@@ -40,29 +36,14 @@ export function ProjectCard({
       <div
         className="mono"
         style={{
-          display: "flex",
-          justifyContent: "space-between",
-          alignItems: "center",
-          gap: "12px",
-          fontSize: "10px",
+          fontSize: "11px",
           letterSpacing: "0.08em",
-          color: "var(--display)",
+          color: "var(--accent)",
           paddingBottom: "14px",
           borderBottom: "1px solid var(--line)",
         }}
       >
-        <span>{tag}</span>
-        <span
-          style={{
-            padding: "2px 8px",
-            borderRadius: "999px",
-            background: "var(--wash)",
-            color: "var(--accent)",
-            whiteSpace: "nowrap",
-          }}
-        >
-          {badge}
-        </span>
+        {title}
       </div>
       {image ? (
         <div
@@ -88,19 +69,6 @@ export function ProjectCard({
       ) : (
         <div style={{ marginTop: "16px" }}>{children}</div>
       )}
-      <div
-        className="mono"
-        style={{
-          marginTop: "14px",
-          paddingTop: "12px",
-          borderTop: "1px solid var(--line)",
-          fontSize: "10px",
-          letterSpacing: "0.06em",
-          color: "var(--subtext)",
-        }}
-      >
-        {footer}
-      </div>
     </figure>
   );
 }

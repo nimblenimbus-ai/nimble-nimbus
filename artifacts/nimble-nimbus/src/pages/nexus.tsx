@@ -80,9 +80,7 @@ export default function Nexus() {
           </div>
           <div className="editorial-split project-row">
             <ProjectCard
-              tag="SIDESTEP // CLUB FORMAT"
-              badge="LONDON"
-              footer="CO-FOUNDED VIA NEXUS · WITH CALUM FORSYTH"
+              title="SIDESTEP"
               ariaLabel="Sidestep brand mark"
               image={{
                 src: "/sidestep-mark.jpg",

@@ -16,8 +16,9 @@ export function DisciplineFigure({ variant, word }: DisciplineFigureProps) {
 
       {variant === "experiment" && (
         <div className="figure-experiment">
-          <span className="exp-frame" />
-          <span className="exp-arc" />
+          <span className="exp-ring exp-ring-1" />
+          <span className="exp-ring exp-ring-2" />
+          <span className="exp-ring exp-ring-3" />
           <span className="exp-node" />
         </div>
       )}

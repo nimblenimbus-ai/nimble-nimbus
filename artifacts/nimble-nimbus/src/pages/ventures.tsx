@@ -34,13 +34,14 @@ export default function Ventures() {
                 to public release.
               </strong>
               <p>
-                Projects that survive Labs discovery graduate to Ventures. Here
-                we turn a proven prototype into a real product or service
-                people can use and pay for.
+                When a Labs prototype proves there is real demand, it moves
+                into Ventures. Here we turn that early proof into a finished
+                product or service people can use and pay for.
               </p>
               <p>
-                We handle the product build, positioning, and release cadence in
-                a small, focused team until it is live in the market.
+                You work directly with a dedicated builder across product,
+                positioning, and release cadence until it is live in the
+                market.
               </p>
             </div>
           </div>
@@ -83,9 +84,7 @@ export default function Ventures() {
           </div>
           <div className="editorial-split project-row">
             <ProjectCard
-              tag="DIVVO.ME // TRIP LEDGER"
-              badge="OFFLINE READY"
-              footer="ONE PRIVATE LINK · ZERO ACCOUNTS · FEWEST TRANSFERS"
+              title="DIVVO"
               ariaLabel="divvo brand mark"
               image={{
                 src: "/divvo-mark.png",

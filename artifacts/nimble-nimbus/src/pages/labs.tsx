@@ -81,9 +81,7 @@ export default function Labs() {
 
           <div className="editorial-split project-row">
             <ProjectCard
-              tag="PORTFOLIO ANALYSER // LOOK-THROUGH"
-              badge="BUILT"
-              footer="COMPANIES · SECTORS · GEOGRAPHY"
+              title="PORTFOLIO ANALYSER"
               ariaLabel="Portfolio Analyser ETF look-through schematic"
             >
               <svg viewBox="0 0 320 120" width="100%" role="img" aria-label="ETF look-through decomposition diagram" style={{ display: "block" }}>
@@ -121,9 +119,7 @@ export default function Labs() {
 
           <div className="editorial-split project-row">
             <ProjectCard
-              tag="STACKWISE // SUPPLEMENT AUDIT"
-              badge="IN SPRINT"
-              footer="ACTIVE INGREDIENTS (MG/MCG) · CONFLICT CHECK"
+              title="STACKWISE"
               ariaLabel="Stackwise supplement audit schematic"
             >
               <svg viewBox="0 0 320 120" width="100%" role="img" aria-label="Supplement stack conflict and timing schedule diagram" style={{ display: "block" }}>
