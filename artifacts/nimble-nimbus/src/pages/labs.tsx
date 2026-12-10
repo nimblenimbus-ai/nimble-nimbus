@@ -165,6 +165,7 @@ export default function Labs() {
         next="/ventures"
         nextLabel="Enter Ventures"
         label="Next // Solution acceleration until MVP"
+        surface="deep"
       />
     </Shell>
   );

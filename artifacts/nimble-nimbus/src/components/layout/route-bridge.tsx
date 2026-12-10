@@ -5,16 +5,24 @@ interface RouteBridgeProps {
   next: string;
   nextLabel: string;
   label: string;
+  surface?: "blue" | "deep";
 }
 
-export function RouteBridge({ next, nextLabel, label }: RouteBridgeProps) {
+export function RouteBridge({
+  next,
+  nextLabel,
+  label,
+  surface = "blue",
+}: RouteBridgeProps) {
   const isExternal = next.startsWith("http://") || next.startsWith("https://");
   const handleClick = () => {
     window.scrollTo({ top: 0, left: 0, behavior: "instant" });
   };
 
   return (
-    <section className="section page-end">
+    <section
+      className={`section page-end ${surface === "deep" ? "deep-field" : ""}`}
+    >
       <div className="section-inner route-bridge reveal">
         <span className="mono">{label}</span>
         {isExternal ? (

@@ -136,6 +136,7 @@ export default function Insights() {
         next="https://www.linkedin.com/in/wheresjek/"
         nextLabel="Connect"
         label="Keep the altitude // Have an idea?"
+        surface="deep"
       />
       {activeArticle && (
         <div
