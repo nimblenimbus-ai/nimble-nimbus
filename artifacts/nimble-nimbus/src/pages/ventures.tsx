@@ -7,6 +7,7 @@ import {
 import { Shell } from "@/components/layout/shell";
 import { PageHero } from "@/components/layout/page-hero";
 import { RouteBridge } from "@/components/layout/route-bridge";
+import { ProjectCard } from "@/components/project-card";
 
 export default function Ventures() {
   return (
@@ -68,89 +69,26 @@ export default function Ventures() {
               </article>
             ))}
           </div>
-          <div
-            className="editorial-split"
-            style={{
-              marginTop: "clamp(56px, 7vw, 96px)",
-              paddingTop: "clamp(48px, 6vw, 80px)",
-              borderTop: "1px solid var(--line)",
-            }}
-          >
-            <div>
-              <span className="editorial-label mono reveal">
-                Ventures // Live product
-              </span>
-              <figure
-                className="reveal"
-                aria-label="divvo expense simplification schematic"
-                style={{
-                  margin: "24px 0 0",
-                  padding: "20px",
-                  border: "1px solid var(--line)",
-                  borderRadius: "6px",
-                  background: "rgba(17, 50, 100, 0.52)",
-                }}
-              >
-                <div
-                  className="mono"
-                  style={{
-                    display: "flex",
-                    justifyContent: "space-between",
-                    alignItems: "center",
-                    fontSize: "10px",
-                    letterSpacing: "0.08em",
-                    color: "var(--display)",
-                    paddingBottom: "14px",
-                    borderBottom: "1px solid var(--line)",
-                  }}
-                >
-                  <span>DIVVO.ME // TRIP LEDGER</span>
-                  <span
-                    style={{
-                      padding: "2px 8px",
-                      borderRadius: "999px",
-                      background: "var(--wash)",
-                      color: "var(--accent)",
-                    }}
-                  >
-                    OFFLINE READY
-                  </span>
-                </div>
-                <div
-                  style={{
-                    marginTop: "16px",
-                    border: "1px solid var(--line)",
-                    borderRadius: "4px",
-                    overflow: "hidden",
-                    background: "#121417",
-                  }}
-                >
-                  <img
-                    src="/divvo-mark.png"
-                    alt="divvo brand mark"
-                    style={{
-                      display: "block",
-                      width: "100%",
-                      aspectRatio: "16 / 10",
-                      objectFit: "cover",
-                    }}
-                  />
-                </div>
-                <div
-                  className="mono"
-                  style={{
-                    marginTop: "12px",
-                    paddingTop: "12px",
-                    borderTop: "1px solid var(--line)",
-                    fontSize: "10px",
-                    letterSpacing: "0.06em",
-                    color: "var(--subtext)",
-                  }}
-                >
-                  ONE PRIVATE LINK · ZERO ACCOUNTS · FEWEST TRANSFERS
-                </div>
-              </figure>
-            </div>
+        </div>
+      </section>
+      <section className="section deep-field">
+        <div className="section-inner">
+          <div className="section-kicker reveal">
+            <span className="line" aria-hidden="true" />
+            <span className="mono">Ventures // Live products</span>
+          </div>
+          <div className="editorial-split project-row">
+            <ProjectCard
+              tag="DIVVO.ME // TRIP LEDGER"
+              badge="OFFLINE READY"
+              footer="ONE PRIVATE LINK · ZERO ACCOUNTS · FEWEST TRANSFERS"
+              ariaLabel="divvo brand mark"
+              image={{
+                src: "/divvo-mark.png",
+                alt: "divvo brand mark",
+                background: "#121417",
+              }}
+            />
             <div className="editorial-copy reveal delay-1">
               <p>
                 <a
