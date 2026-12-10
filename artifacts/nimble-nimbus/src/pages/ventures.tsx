@@ -142,23 +142,7 @@ export default function Ventures() {
                     textUnderlineOffset: "4px",
                   }}
                 >
-                  <span>Visit divvo.me</span>
-                  <ArrowUpRight size={15} strokeWidth={1.8} aria-hidden="true" />
-                </a>
-                <a
-                  href="https://divvo.me/compare"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  style={{
-                    display: "inline-flex",
-                    alignItems: "center",
-                    gap: "6px",
-                    color: "var(--display)",
-                    textDecoration: "underline",
-                    textUnderlineOffset: "4px",
-                  }}
-                >
-                  <span>Compare divvo</span>
+                  <span>Try divvo</span>
                   <ArrowUpRight size={15} strokeWidth={1.8} aria-hidden="true" />
                 </a>
               </div>
