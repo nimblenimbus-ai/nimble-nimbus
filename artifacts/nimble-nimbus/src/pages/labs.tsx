@@ -1,4 +1,4 @@
-import { ScanEye, FlaskConical, ArrowBigRightDash, ArrowUpRight } from "lucide-react";
+import { ScanEye, FlaskConical, ArrowBigRightDash } from "lucide-react";
 import { Shell } from "@/components/layout/shell";
 import { PageHero } from "@/components/layout/page-hero";
 import { RouteBridge } from "@/components/layout/route-bridge";
@@ -157,76 +157,6 @@ export default function Labs() {
                 mcg, flag duplicate doses or mineral competition, and generate a
                 four-phase daily schedule.
               </p>
-            </div>
-          </div>
-
-          <div className="editorial-split project-row">
-            <ProjectCard
-              tag="LINKSTACK // STUDIO HUB"
-              badge="LIVE"
-              footer="LINKSTACK.NIMBLENIMBUS.CO.UK · SELF-HOSTED"
-              ariaLabel="LinkStack studio navigation portal schematic"
-            >
-              <svg viewBox="0 0 320 120" width="100%" role="img" aria-label="LinkStack studio directory card diagram" style={{ display: "block" }}>
-                <rect x="2" y="10" width="316" height="28" rx="4" fill="rgba(142, 197, 252, 0.16)" stroke="#8EC5FC" strokeOpacity="0.55" />
-                <text x="14" y="28" fill="#EAF2FD" fontSize="10" fontFamily="monospace">01 · NIMBLE NIMBUS STUDIO</text>
-
-                <rect x="2" y="46" width="316" height="28" rx="4" fill="rgba(142, 197, 252, 0.12)" stroke="rgba(212, 229, 249, 0.32)" />
-                <text x="14" y="64" fill="#D4E5F9" fontSize="10" fontFamily="monospace">02 · DIVVO EXPENSE SHARING</text>
-
-                <rect x="2" y="82" width="316" height="28" rx="4" fill="rgba(142, 197, 252, 0.12)" stroke="rgba(212, 229, 249, 0.32)" />
-                <text x="14" y="100" fill="#D4E5F9" fontSize="10" fontFamily="monospace">03 · INSIGHTS &amp; FIELD NOTES</text>
-              </svg>
-            </ProjectCard>
-            <div className="editorial-copy reveal delay-1">
-              <p>
-                <a
-                  href="https://linkstack.nimblenimbus.co.uk/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  style={{
-                    color: "var(--accent)",
-                    textDecoration: "underline",
-                    textUnderlineOffset: "5px",
-                  }}
-                >
-                  LinkStack
-                </a>{" "}
-                is Nimble Nimbus&rsquo;s self-hosted navigation hub for studio
-                tools, ventures, and dispatches.
-              </p>
-              <p className="small-copy">
-                One fast, studio-branded directory that keeps every live build
-                and publication easy to reach in a single place.
-              </p>
-              <div
-                style={{
-                  display: "flex",
-                  flexWrap: "wrap",
-                  gap: "24px",
-                  marginTop: "24px",
-                  fontSize: "15px",
-                  fontWeight: 600,
-                  letterSpacing: 0,
-                }}
-              >
-                <a
-                  href="https://linkstack.nimblenimbus.co.uk/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  style={{
-                    display: "inline-flex",
-                    alignItems: "center",
-                    gap: "6px",
-                    color: "var(--accent)",
-                    textDecoration: "underline",
-                    textUnderlineOffset: "4px",
-                  }}
-                >
-                  <span>Visit LinkStack</span>
-                  <ArrowUpRight size={15} strokeWidth={1.8} aria-hidden="true" />
-                </a>
-              </div>
             </div>
           </div>
         </div>
