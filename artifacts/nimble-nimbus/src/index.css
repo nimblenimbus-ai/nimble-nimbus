@@ -651,9 +651,11 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .sprint-orbit { position: absolute; top: 50%; left: 50%; width: 67%; aspect-ratio: 1; border: 1px solid var(--display); border-radius: 50%; transform: translate(-50%, -50%) rotate(-14deg); }
 .sprint-orbit::after { content: ''; position: absolute; top: 2%; left: 43%; width: 12px; height: 12px; background: var(--accent); transform: rotate(45deg); }
 .figure-experiment, .figure-connect, .figure-learn { position: absolute; inset: 35px; pointer-events: none; }
-.exp-frame { position: absolute; top: 14%; left: 10%; width: 52%; height: 58%; border: 1px solid rgba(142,197,252,.55); transform: rotate(-6deg); }
-.exp-arc { position: absolute; top: 22%; left: 32%; width: 46%; aspect-ratio: 1; border: 1px solid var(--display); border-radius: 50%; border-bottom-color: transparent; transform: rotate(28deg); }
-.exp-node { position: absolute; top: 20%; left: 55%; width: 12px; height: 12px; background: var(--accent); transform: rotate(45deg); }
+.exp-ring { position: absolute; top: 50%; left: 50%; width: 46%; aspect-ratio: 1; border: 1px solid var(--display); border-radius: 50%; }
+.exp-ring-1 { transform: translate(-50%, -68%); }
+.exp-ring-2 { transform: translate(-72%, -30%); border-color: rgba(234,242,253,.6); }
+.exp-ring-3 { transform: translate(-28%, -30%); border-color: rgba(142,197,252,.7); }
+.exp-node { position: absolute; top: 50%; left: 50%; width: 12px; height: 12px; background: var(--accent); transform: translate(-50%, -50%) rotate(45deg); }
 .conn-ring { position: absolute; top: 50%; width: 48%; aspect-ratio: 1; border: 1px solid var(--display); border-radius: 50%; transform: translateY(-50%); }
 .conn-ring-a { left: 14%; }
 .conn-ring-b { right: 14%; border-color: rgba(234,242,253,.65); }
