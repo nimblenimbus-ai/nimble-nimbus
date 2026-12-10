@@ -17,7 +17,7 @@ export default function Ventures() {
         tag="Ventures"
         title="Stay for the"
         emphasis="build."
-        description="Solution acceleration until an MVP is built, tested, and ready for the kind of attention that makes it stronger."
+        description="Turning tested Labs prototypes into working products and services ready for the public."
       />
       <section className="section editorial-body">
         <div className="section-inner">
@@ -29,18 +29,18 @@ export default function Ventures() {
             <DisciplineFigure variant="experiment" word="Experiment" />
             <div className="sprint-copy reveal delay-1">
               <strong>
-                Some ideas need
-                <br />a longer runway.
+                From tested prototype
+                <br />
+                to public release.
               </strong>
               <p>
-                Ventures is the close, practical partnership between a
-                promising prototype and a first product people can use. We shape
-                the product, the story, and the operating rhythm together,
-                keeping the team small enough to hear what the work is saying.
+                Projects that survive Labs discovery graduate to Ventures. Here
+                we turn a proven prototype into a real product or service
+                people can use and pay for.
               </p>
               <p>
-                The milestone is a tested MVP with a clear reason to keep
-                going.
+                We handle the product build, positioning, and release cadence in
+                a small, focused team until it is live in the market.
               </p>
             </div>
           </div>
