@@ -1,13 +1,13 @@
-import { Compass, FlaskConical, ChartNoAxesCombined } from "lucide-react";
+import { Wrench, ChartNoAxesCombined, RefreshCw } from "lucide-react";
 import { Shell } from "@/components/layout/shell";
 import { PageHero } from "@/components/layout/page-hero";
 import { RouteBridge } from "@/components/layout/route-bridge";
 import { principles } from "@/data/content";
 
-const principleIcons: Record<string, typeof Compass> = {
-  "Sharp Scope": Compass,
-  "Proof Before Plans": FlaskConical,
-  "Measured in Use": ChartNoAxesCombined,
+const principleIcons: Record<string, typeof Wrench> = {
+  Build: Wrench,
+  Measure: ChartNoAxesCombined,
+  Learn: RefreshCw,
 };
 
 export default function About() {
@@ -48,7 +48,7 @@ export default function About() {
           </div>
           <div className="incubation-line">
             {principles.map(({ title, copy }) => {
-              const Icon = principleIcons[title] ?? Compass;
+              const Icon = principleIcons[title] ?? Wrench;
               return (
                 <article className="incubation-item reveal" key={title}>
                   <span className="incubation-icon" aria-hidden="true">

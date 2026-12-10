@@ -15,12 +15,43 @@ export function DisciplineFigure({ variant, word }: DisciplineFigureProps) {
       {variant === "discover" && <div className="sprint-orbit" />}
 
       {variant === "experiment" && (
-        <div className="figure-experiment">
-          <span className="exp-ring exp-ring-1" />
-          <span className="exp-ring exp-ring-2" />
-          <span className="exp-ring exp-ring-3" />
-          <span className="exp-node" />
-        </div>
+        <svg
+          className="figure-experiment"
+          viewBox="0 0 360 220"
+          preserveAspectRatio="xMidYMid meet"
+        >
+          <circle
+            cx="150"
+            cy="96"
+            r="62"
+            fill="none"
+            stroke="var(--display)"
+            strokeWidth="1"
+          />
+          <rect
+            x="162"
+            y="64"
+            width="110"
+            height="110"
+            fill="none"
+            stroke="rgba(234, 242, 253, 0.65)"
+            strokeWidth="1"
+          />
+          <polygon
+            points="180,22 106,154 254,154"
+            fill="none"
+            stroke="rgba(142, 197, 252, 0.8)"
+            strokeWidth="1"
+          />
+          <rect
+            x="175"
+            y="103"
+            width="10"
+            height="10"
+            fill="var(--accent)"
+            transform="rotate(45 180 108)"
+          />
+        </svg>
       )}
 
       {variant === "connect" && (

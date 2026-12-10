@@ -161,7 +161,7 @@ export default function Nexus() {
                     display: "inline-flex",
                     alignItems: "center",
                     gap: "6px",
-                    color: "var(--display)",
+                    color: "var(--accent)",
                     textDecoration: "underline",
                     textUnderlineOffset: "4px",
                   }}

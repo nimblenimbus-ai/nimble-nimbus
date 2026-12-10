@@ -52,16 +52,16 @@ export interface Principle {
 
 export const principles: readonly Principle[] = [
   {
-    title: "Sharp Scope",
-    copy: "Code is fast to write now. We bring product judgment so you build the right thing on the first pass.",
+    title: "Build",
+    copy: "Turn a hypothesis into the smallest working MVP so you can test real demand before committing months of build.",
   },
   {
-    title: "Proof Before Plans",
-    copy: "Put a working prototype in front of real users in days, and let their behaviour set the roadmap.",
+    title: "Measure",
+    copy: "Track how people actually use and pay for the product, focusing on actionable behaviour over vanity numbers.",
   },
   {
-    title: "Measured in Use",
-    copy: "Every build is judged on whether people actually use it, pay for it, or change how they work.",
+    title: "Learn",
+    copy: "Use what the evidence shows to decide fast: persevere on what works, or pivot before waste compounds.",
   },
 ] as const;
 

@@ -651,11 +651,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .sprint-orbit { position: absolute; top: 50%; left: 50%; width: 67%; aspect-ratio: 1; border: 1px solid var(--display); border-radius: 50%; transform: translate(-50%, -50%) rotate(-14deg); }
 .sprint-orbit::after { content: ''; position: absolute; top: 2%; left: 43%; width: 12px; height: 12px; background: var(--accent); transform: rotate(45deg); }
 .figure-experiment, .figure-connect, .figure-learn { position: absolute; inset: 35px; pointer-events: none; }
-.exp-ring { position: absolute; top: 50%; left: 50%; width: 46%; aspect-ratio: 1; border: 1px solid var(--display); border-radius: 50%; }
-.exp-ring-1 { transform: translate(-50%, -68%); }
-.exp-ring-2 { transform: translate(-72%, -30%); border-color: rgba(234,242,253,.6); }
-.exp-ring-3 { transform: translate(-28%, -30%); border-color: rgba(142,197,252,.7); }
-.exp-node { position: absolute; top: 50%; left: 50%; width: 12px; height: 12px; background: var(--accent); transform: translate(-50%, -50%) rotate(45deg); }
+.figure-experiment { width: 100%; height: 100%; }
 .conn-ring { position: absolute; top: 50%; width: 48%; aspect-ratio: 1; border: 1px solid var(--display); border-radius: 50%; transform: translateY(-50%); }
 .conn-ring-a { left: 14%; }
 .conn-ring-b { right: 14%; border-color: rgba(234,242,253,.65); }
