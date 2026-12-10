@@ -62,7 +62,48 @@ export default function Insights() {
               distance between an idea and its next move.
             </p>
           </div>
-          <div className="article-list" data-testid="list-insights">
+          <div className="incubation-line">
+            {[
+              {
+                title: "Nibble",
+                copy: "One-minute observations on product judgment, scope, and early-stage momentum.",
+                icon: Cherry,
+              },
+              {
+                title: "Field Note",
+                copy: "Working notes from live sprints, experiments, and conversations in the field.",
+                icon: NotebookPen,
+              },
+              {
+                title: "Deep Dive",
+                copy: "Longer breakdowns of engineering leverage, outcome design, and studio playbooks.",
+                icon: Waves,
+              },
+            ].map(({ title, copy, icon: Icon }) => (
+              <article className="incubation-item reveal" key={title}>
+                <span className="incubation-icon" aria-hidden="true">
+                  <Icon size={18} strokeWidth={1.6} />
+                </span>
+                <div>
+                  <h3>{title}</h3>
+                  <p>{copy}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+      <section className="section deep-field">
+        <div className="section-inner">
+          <div className="section-kicker reveal">
+            <span className="line" aria-hidden="true" />
+            <span className="mono">Insights // Dispatches &amp; archive</span>
+          </div>
+          <div
+            className="article-list"
+            data-testid="list-insights"
+            style={{ marginTop: 0 }}
+          >
             {articles.map((article) => {
               const Icon = publicationIcons[article.type];
               return (
