@@ -176,6 +176,7 @@ export default function Nexus() {
         next="/insights"
         nextLabel="Read Insights"
         label="Next // Knowledge base and deep dives"
+        surface="deep"
       />
     </Shell>
   );

@@ -167,6 +167,7 @@ export default function Ventures() {
         next="/nexus"
         nextLabel="Meet Nexus"
         label="Next // Talent syndicate and partnerships"
+        surface="deep"
       />
     </Shell>
   );

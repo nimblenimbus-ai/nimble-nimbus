@@ -67,6 +67,17 @@ export const principles: readonly Principle[] = [
 
 export const articles: readonly Article[] = [
   {
+    id: "field-note-sidestep-01",
+    type: "Field Note",
+    readTime: "12 min",
+    title: "Field notes from the messy middle",
+    intro:
+      "Five things we heard at the first Sidestep salon in Islington exploring transitions, creative itches, and what comes next.",
+    body: "From Night 01 at The Island Queen in Islington: people are entering the messy middle with eyes wide open, AI is muddying what feels real and trusted, and making, building, nature, and play are emerging as antidotes to living in a simulation. Read the full dispatch for overheard lines, themes, and outtakes from the night.",
+    link: "https://sidestep.nimblenimbus.co.uk/fieldnotes",
+    linkText: "Read full field notes",
+  },
+  {
     id: "nibble-altitude",
     type: "Nibble",
     readTime: "01 min",
