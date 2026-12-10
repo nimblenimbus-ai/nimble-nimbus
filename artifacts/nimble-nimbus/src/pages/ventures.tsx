@@ -8,6 +8,7 @@ import { Shell } from "@/components/layout/shell";
 import { PageHero } from "@/components/layout/page-hero";
 import { RouteBridge } from "@/components/layout/route-bridge";
 import { ProjectCard } from "@/components/project-card";
+import { DisciplineFigure } from "@/components/discipline-figure";
 
 export default function Ventures() {
   return (
@@ -20,23 +21,26 @@ export default function Ventures() {
       />
       <section className="section editorial-body">
         <div className="section-inner">
-          <div className="editorial-split">
-            <span className="editorial-label mono reveal">
-              Ventures // Solution acceleration
-            </span>
-            <div className="editorial-copy reveal delay-1">
+          <div className="section-kicker reveal">
+            <span className="line" aria-hidden="true" />
+            <span className="mono">Ventures // Solution acceleration</span>
+          </div>
+          <div className="lab-sprint">
+            <DisciplineFigure variant="experiment" word="Experiment" />
+            <div className="sprint-copy reveal delay-1">
+              <strong>
+                Some ideas need
+                <br />a longer runway.
+              </strong>
               <p>
-                Some ideas need a longer runway. Ventures is the close, practical
-                partnership between a promising prototype and a first product
-                people can use.
+                Ventures is the close, practical partnership between a
+                promising prototype and a first product people can use. We shape
+                the product, the story, and the operating rhythm together,
+                keeping the team small enough to hear what the work is saying.
               </p>
               <p>
-                We shape the product, the story, and the operating rhythm together
-                — keeping the team small enough to hear what the work is saying.
-              </p>
-              <p className="small-copy">
-                The milestone is not a launch-shaped date. It is a tested MVP with
-                a reason to keep going.
+                The milestone is a tested MVP with a clear reason to keep
+                going.
               </p>
             </div>
           </div>

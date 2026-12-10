@@ -3,6 +3,7 @@ import { Shell } from "@/components/layout/shell";
 import { PageHero } from "@/components/layout/page-hero";
 import { RouteBridge } from "@/components/layout/route-bridge";
 import { ProjectCard } from "@/components/project-card";
+import { DisciplineFigure } from "@/components/discipline-figure";
 
 export default function Labs() {
   return (
@@ -23,10 +24,7 @@ export default function Labs() {
             <span className="mono">Labs // Short runway, real signal</span>
           </div>
           <div className="lab-sprint">
-            <div className="sprint-figure reveal" aria-hidden="true">
-              <div className="sprint-orbit" />
-              <span className="sprint-word">Discover</span>
-            </div>
+            <DisciplineFigure variant="discover" word="Discover" />
             <div className="sprint-copy reveal delay-1">
               <strong>
                 One focused sprint.
