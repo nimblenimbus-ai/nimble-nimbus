@@ -7,13 +7,6 @@ export function SiteFooter() {
       <div className="footer-links mono">
         <a
           className="footer-link"
-          href="mailto:idea@nimblenimbus.co.uk"
-          data-testid="link-footer-email"
-        >
-          Email
-        </a>
-        <a
-          className="footer-link"
           href="https://www.linkedin.com/in/wheresjek/"
           target="_blank"
           rel="noopener noreferrer"
